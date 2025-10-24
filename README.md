@@ -1,1 +1,3 @@
 # Public Sector Strategic Planning
+
+A Clarity smart contract designed for public sector organizations to manage strategic planning initiatives on the blockchain. The system handles goal creation with target deadlines, stakeholder registration with role assignments, and initiative tracking with budget allocation. Coordinators can monitor progress measurements and engagement levels while maintaining accountability through principal-based authorization. The contract uses three interconnected maps to efficiently store strategic goals, stakeholder data, and initiative details. Built specifically for consultants who need transparent tracking of planning processes across multiple government entities and community partners.
